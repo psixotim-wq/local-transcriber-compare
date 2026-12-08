@@ -3,6 +3,7 @@ import type { TranscriptionResult } from './transcription';
 export const models = [
   { id: 'Xenova/whisper-small', label: 'Whisper small' },
   { id: 'Xenova/whisper-tiny', label: 'Whisper tiny (лёгкая)' },
+  { id: 'gigaam-v3-ctc', label: 'GigaAM v3 CTC (int8)' },
 ] as const;
 export type ModelId = typeof models[number]['id'];
 export type Comparison = { results: Partial<Record<ModelId, TranscriptionResult>>; selected?: ModelId };
