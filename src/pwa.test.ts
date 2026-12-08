@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs';
 
 describe('GitHub Pages PWA paths', () => {
   it('uses the deployment base for app assets and service worker', () => {
-    expect(readFileSync('vite.config.ts', 'utf8')).toMatch(/base:\s*['"]\/local-transcriber\//);
+    expect(readFileSync('vite.config.ts', 'utf8')).toMatch(/base:\s*['"]\/local-transcriber-compare\//);
     expect(readFileSync('src/main.tsx', 'utf8')).toContain('import.meta.env.BASE_URL');
     const manifest = JSON.parse(readFileSync('public/manifest.webmanifest', 'utf8'));
     expect(manifest.start_url).toBe('./');

@@ -1,7 +1,7 @@
 export interface Segment { id: string; speaker: string; text: string; start?: number; end?: number }
 export interface Recording { id: string; title: string; createdAt: number; audio: Blob; segments: Segment[] }
 const db = () => new Promise<IDBDatabase>((resolve, reject) => {
-  const request = indexedDB.open('local-transcriber', 1);
+  const request = indexedDB.open('local-transcriber-compare-recordings', 1);
   request.onupgradeneeded = () => request.result.createObjectStore('recordings', { keyPath: 'id' });
   request.onsuccess = () => resolve(request.result);
   request.onerror = () => reject(request.error);

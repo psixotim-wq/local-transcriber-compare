@@ -1,3 +1,3 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
-export default defineConfig({ base: '/local-transcriber/', plugins: [react()] });
+export default defineConfig({ base: '/local-transcriber-compare/', plugins: [react()] });
